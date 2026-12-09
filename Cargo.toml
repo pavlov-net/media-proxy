@@ -76,7 +76,7 @@ image-webp = { git = "https://github.com/image-rs/image-webp", branch = "main" }
 zip = { version = "9", default-features = false, features = ["deflate"] }
 
 [target.'cfg(windows)'.dependencies]
-windows-sys = { version = "0.61", features = ["Win32_Media"] }
+windows-sys = { version = "0.101", features = ["Win32_Media"] }
 
 [dev-dependencies]
 proptest = "1"
