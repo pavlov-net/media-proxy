@@ -1251,7 +1251,7 @@ dependencies = [
  "byteorder-lite",
  "color_quant",
  "gif",
- "image-webp 0.2.4 (registry+https://github.com/rust-lang/crates.io-index)",
+ "image-webp 0.2.4",
  "moxcms",
  "num-traits",
  "png",
@@ -1272,8 +1272,8 @@ dependencies = [
 
 [[package]]
 name = "image-webp"
-version = "0.2.4"
-source = "git+https://github.com/image-rs/image-webp?branch=main#f4d80bd965df2c81e65b6f43c1f70e0750bd4b0f"
+version = "0.2.5"
+source = "git+https://github.com/image-rs/image-webp?branch=main#a82237884975794e69cdeee16226ab0c7be20c6c"
 dependencies = [
  "byteorder-lite",
  "quick-error 2.0.1",
@@ -1479,7 +1479,7 @@ dependencies = [
  "gif",
  "gif-dispose",
  "image",
- "image-webp 0.2.4 (git+https://github.com/image-rs/image-webp?branch=main)",
+ "image-webp 0.2.5",
  "infer",
  "lcms2",
  "parking_lot 0.13.0",
